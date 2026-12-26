@@ -8,7 +8,7 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Glass Kafe</title>
+    <title>Glass Kaffee</title>
 
     <style>
 
@@ -222,7 +222,7 @@
 
     <header>
 
-        <a class="brand" href="#home">Glacé.</a>
+        <a class="brand" href="#home">Glass.</a>
 
         <nav aria-label="Navigasi utama">
 
@@ -236,7 +236,7 @@
 
     <section class="hero" id="home">
 
-        <p>GLACÉ COFFEE HOUSE</p>
+        <p>Glass Kaffee Haus</p>
 
         <h1>Secangkir kenikmatan.</h1>
 
@@ -304,7 +304,7 @@
 
     </main>
 
-    <footer>Glacé Café · Kopi untuk semua</footer>
+    <footer>Glass Kaffee · Kopi untuk semua</footer>
 
     <dialog id="custom">
 
@@ -354,8 +354,6 @@
 
     <script>
 
-        // Daftar menu dan harga
-
         const drinks = [
 
             { name: 'Iced Latte', price: 28000, desc: 'Espresso dan susu segar.' },
@@ -382,10 +380,6 @@
 
         let selected = 0;
 
- 
-
-        // Tampilkan menu
-
         function showMenu() {
 
             $('cards').innerHTML = drinks.map((drink, i) => `
@@ -408,10 +402,6 @@
 
         }
 
- 
-
-        // Buka pilihan ukuran dan gula
-
         function choose(i) {
 
             selected = i;
@@ -426,9 +416,6 @@
 
         }
 
- 
-
-        // Tambahkan minuman ke keranjang
 
         $('add').onclick = () => {
 
@@ -472,10 +459,6 @@
 
         };
 
- 
-
-        // Ubah jumlah pesanan
-
         function changeQty(i, amount) {
 
             cart[i].qty += amount;
@@ -493,10 +476,6 @@
             return cart.reduce((sum, x) => sum + x.price * x.qty, 0);
 
         }
-
- 
-
-        // Tampilkan keranjang dan total
 
         function showCart() {
 
@@ -534,9 +513,7 @@
 
         }
 
- 
-
-        // Konfirmasi pesanan (simulasi lokal)
+// bag konfirm pesanan
 
         $('checkout').onsubmit = event => {
 
